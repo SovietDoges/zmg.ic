@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111211">
+    <title>Katalog | Zbrojovka Montgomery</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Přeskočit na obsah</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Zbrojovka Montgomery – úvod"><span class="brand-mark" aria-hidden="true">ZMG</span><span class="brand-name"><strong>Zbrojovka</strong><small>Montgomery</small></span></a>
+        <nav class="main-nav" aria-label="Hlavní navigace">
+          <a class="" href="index.html">Úvod</a>
+          <a class="is-active" href="catalog.html">Katalog</a>
+          <a class="" href="kontakt.html">Kontakt</a>
+          <a class=" nav-cta" href="objednavky.html">Objednávky</a>
+        </nav>
+      </div>
+    </header>
+    <div class="masthead-logo" role="img" aria-label="Logo ZMG">
+      <span class="masthead-wordmark"><span>Z</span><span>M</span><span class="g-letter">G</span></span>
+    </div>
+    <main id="main">
+      <section class="page-heading">
+        <div class="section-wrap">
+          <p class="eyebrow">Nabídka <span></span> Zbrojovky</p>
+          <h1>Katalog</h1>
+          <p class="page-lead">Přehled aktuální nabídky. Pro dostupnost a podrobnosti nás kontaktujte.</p>
+        </div>
+      </section>
+      <section class="catalog-section section-wrap">
+        <div class="catalog-toolbar">
+          <p><strong>Katalog</strong></p>
+          <span>Ceny jsou uvedeny v Kč</span>
+        </div>
+        <div class="category-filter" role="group" aria-label="Filtrovat katalog podle kategorie">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Vše</button>
+          <button class="filter-button" type="button" data-filter="t1" aria-pressed="false">T1</button>
+          <button class="filter-button" type="button" data-filter="t2" aria-pressed="false">T2</button>
+          <button class="filter-button" type="button" data-filter="home-security" aria-pressed="false">Home Security</button>
+          <button class="filter-button" type="button" data-filter="available" aria-pressed="false">Volně dostupné</button>
+          <span class="filter-count" id="catalog-result-count" aria-live="polite">17 položek</span>
+        </div>
+        <!-- Kategorie pro položku: t1, t2, home-defense, available. Odděl více kategorií mezerou. -->
+        <div class="product-grid">
+          <article class="product-card" data-categories="available">
+            <div class="product-image">
+              <img src="https://i.imgur.com/8ewZbfU.png" alt="M2" loading="lazy">
+              <span class="product-number">ZM / 01</span>
+            </div>
+            <div class="product-body">
+              <h2>Vysílačka M2</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Dosáh</dt>
+                  <dd>Velký</dd>
+                </div>
+                <div>
+                  <dt>Počet možných kanálu</dt>
+                  <dd>8</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>1 000 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="available">
+            <div class="product-image">
+              <img src="https://i.imgur.com/ExLY1vy.png" alt="Taser" loading="lazy">
+              <span class="product-number">ZM / 02</span>
+            </div>
+            <div class="product-body">
+              <h2>Taser M26</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Munice</dt>
+                  <dd>Výboj</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>1</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>85 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena výboje</span>
+                <span>25 000Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="available">
+            <div class="product-image">
+              <img src="https://i.imgur.com/R56X0fx.png" alt="Knife" loading="lazy">
+              <span class="product-number">ZM / 03</span>
+            </div>
+            <div class="product-body">
+              <h2>Nůž</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Materiál</dt>
+                  <dd>Kov</dd>
+                </div>
+                <div>
+                  <dt></dt>
+                  <dd></dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>2 500 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="available">
+            <div class="product-image">
+              <img src="https://i.imgur.com/wuww2UR.png" alt="Obuch" loading="lazy">
+              <span class="product-number">ZM / 04</span>
+            </div>
+            <div class="product-body">
+              <h2>Teleskopický obušek</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Materiál</dt>
+                  <dd>Hlinik</dd>
+                </div>
+                <div>
+                  <dt>Delka v rozloženém stavu</dt>
+                  <dd>53cm</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>2 500 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t1">
+            <div class="product-image">
+              <img src="https://i.imgur.com/S6Tp7xz.png" alt="Glock" loading="lazy">
+              <span class="product-number">ZM / 05</span>
+            </div>
+            <div class="product-body">
+              <h2>Glock</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>9 mm</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>17</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>100 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t1">
+            <div class="product-image">
+              <img src="https://imgur.com/4FYOdwI.png" alt="Colt 1911" loading="lazy">
+              <span class="product-number">ZM / 06</span>
+            </div>
+            <div class="product-body">
+              <h2>Colt 1911</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>.45 ACP</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>7</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>75 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="home-security">
+            <div class="product-image">
+              <img src="https://i.imgur.com/2N0ubi4.png" alt="Cam" loading="lazy">
+              <span class="product-number">ZM / 07</span>
+            </div>
+            <div class="product-body">
+              <h2>Kamerový systém</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Možnost sledovat online</dt>
+                  <dd>Ano</dd>
+                </div>
+                <div>
+                  <dt>Ukládaní na cloud</dt>
+                  <dd>Ano</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>650 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span>Individuální objednaní skrze post</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="home-security">
+            <div class="product-image">
+              <img src="https://i.imgur.com/2duiloT.png" alt="lock" loading="lazy">
+              <span class="product-number">ZM / 08</span>
+            </div>
+            <div class="product-body">
+              <h2>Bezpečnostní Zámek</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Odolný</dt>
+                  <dd>Ano</dd>
+                </div>
+                <div>
+                  <dt>Počet možných otočení pro zamčení</dt>
+                  <dd>2</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>750 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span>Individuální objednaní skrze post</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="home-security">
+            <div class="product-image">
+              <img src="https://i.imgur.com/kFwP96K.png" alt="Alarm" loading="lazy">
+              <span class="product-number">ZM / 09</span>
+            </div>
+            <div class="product-body">
+              <h2>Alarm do domacnosti</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Vlastní nastavitelný kód</dt>
+                  <dd>Ano</dd>
+                </div>
+                <div>
+                  <dt>Upozornění o vloupaní poslané skrze SMS</dt>
+                  <dd>Ano</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>300 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span></span>
+                <span>Individuální objednaní skrze post</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/dXsGLMu.png" alt="MP7" loading="lazy">
+              <span class="product-number">ZM / 10</span>
+            </div>
+            <div class="product-body">
+              <h2>MP7</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>4,6 × 30 mm</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>30</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>350 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena zásobníku</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/4hRtjRa.png" alt="Kriss Vector" loading="lazy">
+              <span class="product-number">ZM / 11</span>
+            </div>
+            <div class="product-body">
+              <h2>Kriss Vector</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>.45 ACP</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>30</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>350 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena zásobníku</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/PokoThp.png" alt="KAC PDW" loading="lazy">
+              <span class="product-number">ZM / 12</span>
+            </div>
+            <div class="product-body">
+              <h2>KAC PDW</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>6 × 30 mm</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>30</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>350 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena zásobníku</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/IiwoXH2.png" alt="AK74" loading="lazy">
+              <span class="product-number">ZM / 13</span>
+            </div>
+            <div class="product-body">
+              <h2>AK74</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>5,45 × 39 mm</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>30</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>700 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena zásobníku</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/lq0z2GS.png" alt="H&K HK416" loading="lazy">
+              <span class="product-number">ZM / 14</span>
+            </div>
+            <div class="product-body">
+              <h2>H&K HK416</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>5,56 × 45 mm</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>30</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>700 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena zásobníku</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/xznrYbz.png" alt="Mosin Nagant" loading="lazy">
+              <span class="product-number">ZM / 15</span>
+            </div>
+            <div class="product-body">
+              <h2>Mosin Nagant</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>7,62 × 54R</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>5</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>900 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena munice</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/cSq9qR3.png" alt="Remington 870AE" loading="lazy">
+              <span class="product-number">ZM / 16</span>
+            </div>
+            <div class="product-body">
+              <h2>Remington 870AE</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>12</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>8</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>900 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena munice</span>
+                <span>150 000 Kč</span>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-categories="t2">
+            <div class="product-image">
+              <img src="https://imgur.com/MJedz5h.png" alt="Remington M700" loading="lazy">
+              <span class="product-number">ZM / 17</span>
+            </div>
+            <div class="product-body">
+              <h2>Remington M700</h2>
+              <dl class="spec-list">
+                <div>
+                  <dt>Ráže</dt>
+                  <dd>7,62 mm</dd>
+                </div>
+                <div>
+                  <dt>Kapacita</dt>
+                  <dd>1</dd>
+                </div>
+              </dl>
+              <div class="product-price">
+                <span>Cena</span>
+                <strong>1 500 000 Kč</strong>
+              </div>
+              <div class="product-meta">
+                <span>Cena munice</span>
+                <span>75 000 Kč</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="filter-empty" hidden>V této kategorii zatím nejsou přiřazené žádné položky.</p>
+        <div class="catalog-cta">
+          <p>Máte dotaz k nabídce?</p>
+          <a class="button button-outline" href="kontakt.html">Kontaktujte nás <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand brand-footer" href="index.html"><span class="brand-mark">ZMG</span><span class="brand-name"><strong>Zbrojovka</strong><small>Montgomery</small></span></a>
+        <p>Spolehlivost. Připravenost. Bezpečí.</p>
+        <small>© Zbrojovka Montgomery · Code and design by SovietDog</small>
+      </div>
+    </footer>
+    <script>
+      (() => {
+                    const grid = document.querySelector(".product-grid");
+                    const cards = Array.from(grid.querySelectorAll(".product-card"));
+                    const buttons = Array.from(document.querySelectorAll(".filter-button"));
+                    const count = document.getElementById("catalog-result-count");
+                    const empty = document.querySelector(".filter-empty");
+                    const plural = value => value === 1 ? "položka" : value >= 2 && value <= 4 ? "položky" : "položek";
+                    buttons.forEach(button => button.addEventListener("click", () => {
+                      const filter = button.dataset.filter;
+                      let visibleCount = 0;
+                      cards.forEach(card => {
+                        const categories = (card.dataset.categories || "").split(/\s+/).filter(Boolean);
+                        const visible = filter === "all" || categories.includes(filter);
+                        card.hidden = !visible;
+                        if (visible) visibleCount++;
+                      });
+                      buttons.forEach(item => {
+                        const active = item === button;
+                        item.classList.toggle("is-active", active);
+                        item.setAttribute("aria-pressed", String(active));
+                      });
+                      count.textContent = `${visibleCount} ${plural(visibleCount)}`;
+                      empty.hidden = visibleCount !== 0;
+                    }));
+                  })();
+    </script>
+  </body>
+</html>
